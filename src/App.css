@@ -1,0 +1,416 @@
+
+.brand {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -1.5px;
+    color: #29243d;
+}
+
+.brand span {
+    color: #ad1863;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px max(24px, calc((100% - 1100px) / 2));
+    background: white;
+    border-bottom: 1px solid #eae7f2;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.welcome {
+    font-size: 14px;
+    color: #625d74;
+}
+
+.logout-link {
+    border: none;
+    background: transparent;
+    color: #f55b96;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.main-layout {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 680px) minmax(240px, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.feed-column {
+    min-width: 0;
+}
+
+.feed-heading {
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    color: #860622;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.feed-heading h1 {
+    margin: 8px 0;
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+.feed-heading .muted {
+    margin-top: 0;
+}
+
+.weather-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.weather-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.weather-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.weather-info {
+    flex: 1;
+}
+
+.weather-info h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.weather-info p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.weather-temperature {
+    font-size: 27px;
+    font-weight: bold;
+    color: #b81a34;
+}
+
+.composer {
+    display: flex;
+    gap: 13px;
+    padding: 20px;
+    margin-bottom: 28px;
+}
+
+.avatar {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #eee8ff;
+    color: #7150d0;
+    font-weight: bold;
+}
+
+.post-form {
+    flex: 1;
+    min-width: 0;
+}
+
+.post-form textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 90px;
+    border: none;
+    padding: 9px 0;
+    color: #26243a;
+    outline: none;
+}
+
+.composer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0edf6;
+}
+
+.post-button {
+    padding: 10px 22px;
+}
+
+.user-search {
+    padding: 24px;
+    margin: 25px 0;
+}
+
+.user-search h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.user-search form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.user-search input {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.search-results {
+    margin-top: 20px;
+}
+
+.search-results h3 {
+    margin-bottom: 15px;
+}
+
+.feed-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 2px 13px;
+}
+
+.feed-title h2 {
+    font-size: 19px;
+    margin: 0;
+}
+
+.post-card {
+    padding: 20px;
+    margin-bottom: 14px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.post-author {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.post-author strong {
+    font-size: 14px;
+}
+
+.post-content {
+    margin: 20px 0;
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 13px;
+    border-top: 1px solid #f0edf6;
+}
+
+.like-button,
+.delete-button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 13px;
+}
+
+.like-button {
+    color: #777187;
+}
+
+.like-button:hover,
+.like-button.liked {
+    color: #d74778;
+    background: #fff0f5;
+}
+
+.delete-button {
+    color: #b94c59;
+}
+
+.delete-button:hover {
+    background: #fff0f1;
+}
+
+.empty-state {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.sidebar {
+    position: sticky;
+    top: 25px;
+}
+
+.trending-card {
+    padding: 22px;
+}
+
+.trending-card h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.trending-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0edf6;
+}
+
+.trending-item:last-child {
+    border-bottom: none;
+}
+
+.trending-item strong {
+    font-size: 14px;
+    color: #a51d50;
+}
+
+.trending-item p {
+    margin: 5px 0 0;
+}
+
+.trending-item span {
+    color: #d74778;
+    font-size: 20px;
+}
+
+.sidebar-message {
+    margin-top: 20px;
+    padding: 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+.sidebar-message h3 {
+    margin-top: 0;
+}
+
+.sidebar-message span {
+    font-size: 40px;
+    color: #e9a3ba;
+}
+
+.page-footer {
+    padding: 25px 0;
+    color: #9691a5;
+    text-align: center;
+    font-size: 12px;
+}
+
+.loading-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #858297;
+}
+
+.loading-screen h2 {
+    font-size: 38px;
+    color: #29243d;
+    margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 500px) {
+    .topbar {
+        padding: 15px 18px;
+    }
+
+    .topbar-right {
+        gap: 10px;
+    }
+
+    .welcome {
+        font-size: 12px;
+    }
+
+    .main-layout {
+        margin-top: 27px;
+        padding: 0 13px;
+    }
+
+    .feed-heading h1 {
+        font-size: 27px;
+    }
+
+    .composer,
+    .post-card {
+        padding: 15px;
+    }
+
+    .composer {
+        gap: 10px;
+    }
+
+    .composer-bottom {
+        align-items: flex-end;
+    }
+
+    .weather-card {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .weather-icon img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .weather-temperature {
+        font-size: 22px;
+    }
+}
